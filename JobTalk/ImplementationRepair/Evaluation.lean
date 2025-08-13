@@ -70,8 +70,8 @@ def outline2 := mkOutlineSlide 2
 
 
 \node<10->[rounded corners, fill=blue!30, draw=none] at (-1.0,2.25) {\fontsize{18}{18}\selectfont{Iteration Order}};
-\node<11->[rounded corners, fill=blue!30, draw=none] at (-3.0,0.5) {\fontsize{18}{18}\selectfont{Pure to Mutable}};
-\node<12->[rounded corners, fill=blue!30, draw=none] at (4.0,0.25) {\fontsize{18}{18}\selectfont{Mutable to Pure}};
+\node<11->[rounded corners, fill=blue!30, draw=none] at (-4.0,0.75) {\fontsize{18}{18}\selectfont{Pure to Mutable}};
+\node<12->[rounded corners, fill=blue!30, draw=none] at (3.0,0.5) {\fontsize{18}{18}\selectfont{Mutable to Pure}};
 \node<13->[rounded corners, fill=blue!30, draw=none] at (5.0,2.5) {\fontsize{18}{18}\selectfont{Data Structure}};
 
   \end{tikzpicture}

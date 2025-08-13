@@ -93,6 +93,7 @@ let to_array s =
   \end{center}
   |]
 
+#latex_preamble [|\newcommand{\marked}[2]{\tikzmark{#1-start}{#2}\tikzmark{#1-end}}|]
 
 #latex_slide  do
   latex![|

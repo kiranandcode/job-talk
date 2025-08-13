@@ -132,8 +132,8 @@ import JobTalk.Utils
         draw<maths_new->["big arrow", "draw=primary1"] ("(math_old) -- (math_new)")
         draw<code_new_failure->["big arrow", "dashed", "draw=primary2"] ("(program_old) -- ($(program_new) ! 0.5 ! (program_old)$) node[starburst,fill=primary2] (explosion) {}")
 
-        node<maths_new_benefit1->["highlight comment"] at ("($(math_new) + (-1.5, 1.0)$)") "No maintenance"
-        node<maths_new_benefit2->["highlight comment"] at ("($(math_new) + (1.5, 1.0)$)") "Unchanged"
+        node<maths_new_benefit1->["highlight comment"] at ("($(math_new) + (-1.5, 1.0)$)") "Unchanged"
+        node<maths_new_benefit2->["highlight comment"] at ("($(math_new) + (1.5, 1.0)$)") "No maintenance"
 
         node<code_new_failure_err->["highlight comment bad"] at ("($(program_new) + (1.5, 0.75)$)") "err: file not found"
 
